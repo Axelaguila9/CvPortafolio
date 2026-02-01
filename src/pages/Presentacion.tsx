@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { FaLinkedin, FaGithub, FaInstagram, FaWhatsapp } from 'react-icons/fa';
 import { SiGmail } from 'react-icons/si';
 import TextType from '../components/TextType';
